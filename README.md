@@ -1,4 +1,4 @@
-# Retail Checkout Service API
+# Retail Checkout Service API 
 
 Hola! este proyecto implementa un backend de un servicio checkout para retail. Su objetivo principal es procesar un carrito de compras, aplicar reglas de negocio dinámicas (promociones) y calcular el desglose final.
 
